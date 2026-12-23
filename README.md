@@ -2,13 +2,14 @@
 
 Azure Data Engineer based in Denton, Texas. MS in Computer Science, University of North Texas (Dec 2026).
 
-I build ELT pipelines with Azure Data Factory, ADLS Gen2, Databricks PySpark, Delta Lake, SQL, Python, and Power BI. Every project below has its own Azure resource group, Bronze/Silver/Gold storage, dashboard, and GitHub Actions CI.
+I build ELT pipelines with Azure Data Factory, ADLS Gen2, Databricks PySpark, Delta Lake, SQL, Python, and Power BI. The Azure Healthcare Lakehouse ran end to end in Azure. The other projects below ran locally, with Databricks-ready notebooks where applicable and GitHub Actions CI.
 
 ## Featured Projects
 
 | Project | Domain | Stack |
 |---|---|---|
 | [Azure Healthcare Lakehouse](https://github.com/Deepak261220/azure-healthcare-lakehouse) | Healthcare | ADF, ADLS Gen2, Databricks, Delta Lake |
+| [dbt + Snowflake Retail Analytics](https://github.com/Deepak261220/dbt-snowflake-retail-analytics) | Retail | dbt, Snowflake-ready models, 19 tests validated locally on DuckDB, Snowflake target ready |
 | [Banking Fraud Detection Pipeline](https://github.com/Deepak261220/banking-fraud-detection-pipeline) | Banking | PySpark, rule-based fraud flags, KPIs |
 | [Retail Sales Lakehouse](https://github.com/Deepak261220/retail-sales-lakehouse) | Retail | Medallion architecture, sales KPIs |
 | [Supply Chain Tracker](https://github.com/Deepak261220/supply-chain-tracker) | Logistics | On-time delivery, delay analysis |
